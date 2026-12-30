@@ -24,7 +24,7 @@ From this directory:
 
 Gradle downloads any missing dependencies on the first online build. To build without network access after dependencies are cached, add `--offline`.
 
-Debug APK: `app/build/outputs/apk/debug/app-debug.apk`.
+Debug APK: `app/build/outputs/apk/debug/app-debug.apk`. The [GitHub Releases page](https://github.com/nascentt/Android-Stay-Awake/releases) includes the installable v1.0 debug-signed APK.
 
 ## Install over wireless ADB
 
